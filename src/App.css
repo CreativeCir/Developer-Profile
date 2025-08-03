@@ -1,38 +1,82 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #f5f7fa;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  background-color: #3498db;
   color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin: 2rem 0;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.profile-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin: 2rem auto;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 500px;
+  transition: all 0.4s ease;
+}
+
+.profile-card img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ecf0f1;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-card h2 {
+  margin: 1.5rem 0 0.8rem;
+  color: #2c3e50;
+  font-size: 1.8rem;
+}
+
+.profile-card p {
+  margin: 0.8rem 0;
+  line-height: 1.7;
+  color: #34495e;
+  font-size: 1.1rem;
+}
+
+.profile-card strong {
+  color: #2c3e50;
+}
+
+.timer {
+  margin-top: 2.5rem;
+  font-size: 1.15rem;
+  color: #7f8c8d;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
